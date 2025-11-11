@@ -1,0 +1,45 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+client/dist/
+client/build/
+
+# Env
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+coverage/
+coverage-reports/
+*.log
+
+# CV folder (if it has node modules/builds)
+cv/node_modules/
+cv/dist/
+
+# Vite/React
+.vite/
+
+# Windows
+Thumbs.db
+
+# lock files (optional)
+.pnpm-debug.log
+
+# Local dev containers
+.devcontainer/

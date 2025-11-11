@@ -1,0 +1,188 @@
+/* ==================== RESET & BASE ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Light Mode */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+  --border-color: #e5e7eb;
+  --shadow: rgba(0, 0, 0, 0.1);
+  
+  /* Accent Colors */
+  --accent-blue: #3b82f6;
+  --accent-purple: #9333ea;
+  --accent-pink: #ec4899;
+  --gradient-primary: linear-gradient(135deg, #3b82f6 0%, #9333ea 100%);
+  --gradient-secondary: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+}
+
+[data-theme="dark"] {
+  --bg-primary: #111827;
+  --bg-secondary: #1f2937;
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --border-color: #374151;
+  --shadow: rgba(0, 0, 0, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ==================== CURSOR & USER SELECT ==================== */
+/* Elementos interativos - sem seleção de texto */
+button, 
+a, 
+[role="button"],
+.btn,
+.nav-link,
+.social-icon,
+.skill-badge,
+.project-card,
+.theme-toggle,
+.hero-greeting,
+.hero-name,
+.hero-description,
+.section-title,
+.section-subtitle,
+.about-content,
+.about-text,
+.skills-title,
+.footer-text,
+.project-title,
+.project-description {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+}
+
+/* Cursor pointer para clicáveis */
+button,
+a,
+.btn,
+.nav-link,
+.social-icon,
+.project-card,
+.theme-toggle {
+  cursor: pointer !important;
+}
+
+/* Cursor default para texto não-clicável */
+.hero-greeting,
+.hero-name,
+.hero-description,
+.section-title,
+.section-subtitle,
+.about-content,
+.about-text,
+.skills-title,
+.footer-text,
+.project-title,
+.project-description {
+  cursor: default !important;
+}
+
+/* Inputs mantêm cursor de texto */
+input, 
+textarea,
+[contenteditable="true"] {
+  cursor: text !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+}
+
+/* Filhos herdam propriedades do pai */
+.btn *,
+.nav-link *,
+.social-icon *,
+.skill-badge *,
+.project-card *,
+.hero-greeting *,
+.hero-name *,
+.hero-description *,
+.section-title *,
+.section-subtitle *,
+.about-content *,
+.about-text *,
+.skills-title *,
+.footer-text *,
+.project-title *,
+.project-description * {
+  cursor: inherit !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25% { transform: translateY(-20px) translateX(10px); }
+  50% { transform: translateY(-10px) translateX(-10px); }
+  75% { transform: translateY(-30px) translateX(5px); }
+}
+
+.animate-slideUp {
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
