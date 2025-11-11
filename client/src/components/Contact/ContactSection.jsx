@@ -1,4 +1,5 @@
-import { Mail, Github, Linkedin, Download } from 'lucide-react';
+import { Mail, Github, Linkedin, Download } from '@/components/icons';
+
 import './ContactSection.css';
 
 const ContactSection = () => {

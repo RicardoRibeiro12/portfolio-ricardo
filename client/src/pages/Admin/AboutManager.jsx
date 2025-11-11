@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Save } from 'lucide-react';
+import { Save } from '@/components/icons';
 
 const AboutManager = () => {
   const [aboutData, setAboutData] = useState({

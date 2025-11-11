@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X, LogOut, Home, Briefcase, User, FileText } from 'lucide-react';
+import { Menu, X, LogOut, Home, Briefcase, User, FileText } from '@/components/icons';
 import { useNavigate } from 'react-router-dom';
 import DashboardHome from './DashboardHome';
 import ProjectsManager from './ProjectsManager';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Save, X, Upload } from 'lucide-react';
+import { Save, X, Upload } from '@/components/icons';
 
 const ProjectForm = ({ project, onSave, onClose }) => {
   const [formData, setFormData] = useState(project || {

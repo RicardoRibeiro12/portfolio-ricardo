@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Upload, FileText, Download, Trash2 } from 'lucide-react';
+import { Upload, FileText, Download, Trash2 } from '@/components/icons';
 
 const CVManager = () => {
   const [currentCV, setCurrentCV] = useState('Ricardo_Ribeiro_CV.pdf');

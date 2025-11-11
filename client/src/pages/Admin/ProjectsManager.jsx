@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Plus, Edit2, Trash2 } from 'lucide-react';
+import { Plus, Edit2, Trash2 } from '@/components/icons';
 import ProjectForm from './ProjectForm';
 
 const ProjectsManager = () => {
